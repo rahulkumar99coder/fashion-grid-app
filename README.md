@@ -1,3 +1,10 @@
+## this is the screenshot of the features
+<img width="370" height="828" alt="image" src="https://github.com/user-attachments/assets/4d438e50-07fe-4897-b62d-fb74d4a735d8" />
+<img width="357" height="687" alt="image" src="https://github.com/user-attachments/assets/57ebdb3c-4709-4741-8532-ef1dfd30d1c6" />
+<img width="355" height="795" alt="image" src="https://github.com/user-attachments/assets/a5de25d3-47a7-43df-88c7-3786f348b37f" />
+
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
